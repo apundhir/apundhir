@@ -1,7 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="AskAjay.ai. I help leaders make AI real.">
-<!-- AskAjay.ai GitHub profile banner (B4, vp-design G9 PASS, 2026-10-13).
-     Tagline in Clash Display (brand heading family; tokens reserve Playfair
-     for pull quotes). The registered askajay-lockup-dark.svg group is placed
-     unaltered at right; its caret inner and ".ai" are the frame's single gold
-     unit. Render: scripts/render_banner.sh -->
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E3A5C"/><stop offset="1" stop-color="#0A0A0A"/></linearGradient></defs><rect width="1280" height="320" fill="url(#g)"/><text x="88" y="146" font-family="'Clash Display', 'Arial Black', sans-serif" font-size="68" font-weight="500" letter-spacing="-0.02em" word-spacing="0.08em" fill="#FAF7F2">I help leaders</text><text x="88" y="222" font-family="'Clash Display', 'Arial Black', sans-serif" font-size="68" font-weight="600" letter-spacing="-0.02em" word-spacing="0.08em" fill="#FAF7F2">make AI real.</text><g transform="translate(826,95) scale(0.9)"><g transform="translate(24,28) scale(0.84)"><polyline points="15,73 50,31 85,73" fill="none" stroke="#FAF7F2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><polyline points="33,67 50,45 67,67" fill="none" stroke="#C9A84C" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></g><text x="128" y="92" font-family="'Clash Display', 'Arial Black', sans-serif" font-size="56" letter-spacing="-0.01em"><tspan font-weight="400" fill="#FAF7F2" fill-opacity="0.50">Ask</tspan><tspan font-weight="600" fill="#FAF7F2">Ajay</tspan><tspan font-weight="600" fill="#C9A84C">.ai</tspan></text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1584 396" width="2560" height="640" role="img" aria-label="AskAjay.ai. I help leaders make AI real.">
+<!-- AskAjay.ai GitHub profile banner (2026-12-14). Same design as the LinkedIn
+     and X banners uploaded that day: flat Deep Ocean ground, the tagline in
+     Playfair Display, the wordmark, and a dotted circle beside a solid circle
+     in Clay (Ocean form, #E58B63). The ".ai" is the frame's only gold.
+     This replaces the Clash Display banner that passed G9 on 2026-10-13. No G9
+     verdict has been run on this one. Render: scripts/render_banner.sh -->
+<rect width="1584" height="396" fill="#0E3A5C"/>
+<text x="120" y="146" font-family="'Playfair Display', Georgia, serif" font-weight="400" font-size="76" fill="#FAF7F2">I help leaders</text>
+<text x="120" y="236" font-family="'Playfair Display', Georgia, serif" font-style="italic" font-weight="600" font-size="76" fill="#FAF7F2">make AI real.</text>
+<text x="122" y="322" font-family="'Clash Display', 'Arial Black', sans-serif" font-size="38" letter-spacing="-0.01em"><tspan font-weight="400" fill="#FAF7F2" fill-opacity="0.5">Ask</tspan><tspan font-weight="600" fill="#FAF7F2">Ajay</tspan><tspan font-weight="600" fill="#C9A84C">.ai</tspan></text>
+<circle cx="1280" cy="198" r="150" fill="none" stroke="#FAF7F2" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round"/>
+<circle cx="1470" cy="198" r="150" fill="#E58B63"/>
+</svg>
