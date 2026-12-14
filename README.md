@@ -30,10 +30,10 @@ I spent fifteen years building AI inside large companies: Nokia, Samsung, Americ
 
 <!-- LATEST_WRITING_START -->
 - [Agentic AI Transformation Is Not a Program](https://askajay.ai/thinking/agentic-ai-transformation-not-a-program)
+- [The Data Kept Its Shape and Lost Its Meaning](https://askajay.ai/thinking/data-quality-checks-miss-meaning-changes)
+- [Six Years of Notice, and the Numbers Still Moved](https://askajay.ai/thinking/data-changes-notice-is-not-enough)
+- [What Is AI Governance? A Plain Answer for Leaders](https://askajay.ai/thinking/what-is-ai-governance)
 - [Four AI Rule Deadlines Between Now and January 2027](https://askajay.ai/thinking/regulation-note-2026-10)
-- [Promise Arbitrage: Why Nobody Prices an AI Promise Until Engineering Pays It](https://askajay.ai/thinking/promise-arbitrage)
-- [The Evaluation Gap: Why Good Boards Fund Bad AI](https://askajay.ai/thinking/evaluation-gap)
-- [An AI Agent Is a Hire. Measure It Like One.](https://askajay.ai/thinking/agentic-work-unit-ledger)
 <!-- LATEST_WRITING_END -->
 
 More at [askajay.ai/thinking](https://askajay.ai/thinking). Every other Tuesday I send [The Brief](https://askajay.ai/brief): one argument, one correction of the week's coverage, one move for Monday.
